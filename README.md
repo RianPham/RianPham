@@ -13,7 +13,7 @@ const rian = {
   name: "Rian Phạm",
   role: "IT Student & Front-End Developer",
   focus: ["ReactJS", "UI/UX Design", "Web Development"],
-  learning: "🌱Always learning and improving coding skills",
+  slogan: "Never stop trying to be succesful",
 };
 ```
 
